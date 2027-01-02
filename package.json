@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "2.112.2",
+    "@vercel/speed-insights": "^2.1.1",
     "lucide-react": "1.21.0",
     "react": "19.2.7",
     "react-dom": "19.2.7"
